@@ -1,0 +1,193 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@dogshome.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "username": "user",
+      "password": "user123",
+      "email": "user@dogshome.com",
+      "role": "user"
+    }
+  ],
+  "dogs": [
+    {
+      "id": 1,
+      "name": "Max",
+      "breed": "Labrador",
+      "age": 3,
+      "gender": "Male",
+      "color": "Golden",
+      "status": "available",
+      "description": "Friendly and energetic labrador who loves to play fetch and go for long walks. He's great with children and other pets.",
+      "image": "https://images.unsplash.com/photo-1543466835-00a7907e9de1",
+      "temperament": "Playful, Friendly, Energetic",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Good with kids", "Loves water", "Obedient"]
+    },
+    {
+      "id": 2,
+      "name": "Bella",
+      "breed": "German Shepherd",
+      "age": 2,
+      "gender": "Female",
+      "color": "Black and Tan",
+      "status": "available",
+      "description": "Intelligent and protective companion, great with families. Bella is highly trainable and loves mental stimulation.",
+      "image": "https://wallpapers.com/images/hd/bright-german-shepherd-dog-az4sanyk2mebg0y7.jpg",
+      "temperament": "Loyal, Intelligent, Protective",
+      "health": "Vaccinated, Spayed, Microchipped",
+      "traits": ["Guard dog", "Highly trainable", "Active"]
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "breed": "Bulldog",
+      "age": 4,
+      "gender": "Male",
+      "color": "White",
+      "status": "available",
+      "description": "Calm and gentle bulldog who enjoys relaxing at home. Charlie is low-energy and perfect for apartment living.",
+      "image": "https://images.unsplash.com/photo-1560807707-8cc77767d783",
+      "temperament": "Calm, Gentle, Affectionate",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Low energy", "Good with cats", "Apartment-friendly"]
+    },
+    {
+      "id": 4,
+      "name": "Luna",
+      "breed": "Golden Retriever",
+      "age": 1,
+      "gender": "Female",
+      "color": "Cream",
+      "status": "pending",
+      "description": "Playful and affectionate, loves swimming and retrieving. Luna is still a puppy at heart and loves to play.",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.F2n8lG77WJwtWolnzDzkEwHaJ4?pid=Api&P=0&h=180",
+      "temperament": "Playful, Affectionate, Intelligent",
+      "health": "Vaccinated, Spayed, Microchipped",
+      "traits": ["Loves water", "Great retriever", "Family-friendly"]
+    },
+    {
+      "id": 5,
+      "name": "Jack",
+      "breed": "Husky",
+      "age": 2,
+      "gender": "Male",
+      "color": "Gray and White",
+      "status": "available",
+      "description": "Energetic husky with striking blue eyes. Jack loves cold weather and needs plenty of exercise.",
+      "image": "https://up.yimg.com/ib/th/id/OIP.heSguU0NKAlz6wZj3eNDzQHaEo?pid=Api&rs=1&c=1&qlt=95&w=162&h=101",
+      "temperament": "Energetic, Independent, Vocal",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Cold weather lover", "Needs exercise", "Vocal"]
+    },
+    {
+      "id": 6,
+      "name": "Tommy",
+      "breed": "Labrador",
+      "age": 2,
+      "gender": "Male",
+      "color": "Black",
+      "status": "available",
+      "description": "Friendly and energetic labrador who loves to play fetch.",
+      "image": "https://tse3.mm.bing.net/th/id/OIP.5SKy7vaF9jvrXdmYcJkprgHaFS?pid=Api&P=0&h=180",
+      "temperament": "Playful, Friendly, Energetic",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Good with kids", "Loves water", "Obedient"]
+    },
+    {
+      "id": 7,
+      "name": "Zoya",
+      "breed": "Golden Retriever",
+      "age": 1,
+      "gender": "Female",
+      "color": "Golden",
+      "status": "pending",
+      "description": "Gentle and intelligent, loves swimming and retrieving.",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.F2n8lG77WJwtWolnzDzkEwHaJ4?pid=Api&P=0&h=180",
+      "temperament": "Playful, Affectionate, Intelligent",
+      "health": "Vaccinated, Spayed, Microchipped",
+      "traits": ["Loves water", "Great retriever", "Family-friendly"]
+    },
+    {
+      "id": 8,
+      "name": "Rocky",
+      "breed": "Bulldog",
+      "age": 4,
+      "gender": "Male",
+      "color": "Brown",
+      "status": "available",
+      "description": "Calm and courageous with a loving disposition.",
+      "image": "https://up.yimg.com/ib/th/id/OIP.EkLk93f1eGWoUjj_L4uVawHaE8?pid=Api&rs=1&c=1&qlt=95&w=183&h=122",
+      "temperament": "Calm, Gentle, Affectionate",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Low energy", "Good with cats", "Apartment-friendly"]
+    },
+    {
+      "id": 9,
+      "name": "Browny",
+      "breed": "Husky",
+      "age": 2,
+      "gender": "Male",
+      "color": "Brown and White",
+      "status": "adopted",
+      "description": "Energetic and independent with striking blue eyes.",
+      "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&h=400&q=80",
+      "temperament": "Energetic, Independent, Vocal",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Cold weather lover", "Needs exercise", "Vocal"]
+    },
+    {
+      "id": 10,
+      "name": "Charlie",
+      "breed": "Beagle",
+      "age": 5,
+      "gender": "Male",
+      "color": "Tri-color",
+      "status": "available",
+      "description": "Curious and merry, great with kids and other pets.",
+      "image": "https://cdn.britannica.com/17/234217-050-F74C669C/Beagle-hound-dog-puppy.jpg",
+      "temperament": "Curious, Merry, Friendly",
+      "health": "Vaccinated, Neutered, Microchipped",
+      "traits": ["Good with kids", "Curious", "Friendly"]
+    }
+  ],
+  "adoptions": [
+    {
+      "id": 1,
+      "adopterName": "Sarah Johnson",
+      "email": "sarah.j@example.com",
+      "phone": "(555) 123-4567",
+      "address": "123 Maple Street, Springfield, IL 62704",
+      "dogName": "Buddy",
+      "dogBreed": "Golden Retriever",
+      "adoptionDate": "2023-11-15",
+      "feedback": "Great experience!",
+      "status": "completed",
+      "invoiceId": "DOG-2023-0876",
+      "totalAmount": 300.00,
+      "createdAt": "2023-11-15T10:00:00Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "invoiceId": "DOG-2023-0876",
+      "adoptionId": 1,
+      "date": "2023-11-15",
+      "status": "completed",
+      "adoptionFee": 150.00,
+      "vaccinationMedical": 75.00,
+      "microchipping": 25.00,
+      "starterKit": 50.00,
+      "totalAmount": 300.00
+    }
+  ]
+}
+
+

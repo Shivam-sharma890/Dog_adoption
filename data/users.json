@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@dogshome.com",
+      "role": "admin",
+      "createdAt": "2025-11-16T06:58:33.555Z"
+    },
+    {
+      "id": 2,
+      "username": "user",
+      "password": "user123",
+      "email": "user@dogshome.com",
+      "role": "user",
+      "createdAt": "2025-11-16T06:58:33.556Z"
+    },
+    {
+      "id": 1763291287437,
+      "username": "qwertyu",
+      "password": "asdfghjk",
+      "email": "qwertyu@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T11:08:07.437Z"
+    },
+    {
+      "id": 1763292103366,
+      "username": "qwertyqwertyu",
+      "password": "1234567qwsdfg",
+      "email": "qwertyqwertyu@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T11:21:43.366Z"
+    },
+    {
+      "id": 1763292954384,
+      "username": "shivam",
+      "password": "123456",
+      "email": "shivam@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T11:35:54.384Z"
+    },
+    {
+      "id": 1763308167492,
+      "username": "shivam",
+      "password": "12345",
+      "email": "shivam@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T15:49:27.492Z"
+    },
+    {
+      "id": 1763313966347,
+      "username": "qwertyu",
+      "password": "1234567",
+      "email": "qwertyu@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T17:26:06.347Z"
+    },
+    {
+      "id": 1763314719142,
+      "username": "shivam",
+      "password": "12345",
+      "email": "shivam@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T17:38:39.142Z"
+    },
+    {
+      "id": 1763319815520,
+      "username": "shivam",
+      "password": "12345",
+      "email": "shivam@example.com",
+      "role": "user",
+      "createdAt": "2025-11-16T19:03:35.520Z"
+    },
+    {
+      "id": 1763349863223,
+      "username": "vshjsc",
+      "password": "axshvjac",
+      "email": "vshjsc@example.com",
+      "role": "user",
+      "createdAt": "2025-11-17T03:24:23.223Z"
+    }
+  ]
+}

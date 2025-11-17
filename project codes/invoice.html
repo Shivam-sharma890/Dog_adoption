@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Adoption Invoice - DogsHome</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #f5f7fa; padding: 20px; font-family: 'Segoe UI'; }
+        .container { max-width: 1000px; margin: auto; background: #fff; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); overflow: hidden; }
+
+        header { background: linear-gradient(120deg,#6c63ff,#4a43c9); color:white; padding:25px; text-align:center; position:relative; }
+        .user-section { position:absolute; right:25px; top:20px; display:flex; gap:12px; }
+
+        nav.nav-links { display:flex; justify-content:center; gap:25px; margin:25px 0; }
+        nav.nav-links a { color:#4a43c9; text-decoration:none; padding:8px 15px; border-radius:6px; font-weight:600; }
+        nav.nav-links a.active, nav.nav-links a:hover { background:#6c63ff; color:white; }
+
+        .invoice-container { padding:30px; }
+        .invoice-header { display:flex; justify-content:space-between; border-bottom:2px solid #eee; padding-bottom:20px; margin-bottom:30px; }
+
+        .invoice-details { background:#f9fafc; padding:15px; border-radius:8px; }
+        .invoice-id { color:#6c63ff; font-weight:bold; }
+
+        .adoption-details { display:grid; grid-template-columns:1fr 1fr; gap:30px; margin-bottom:30px; }
+
+        .detail-card { background:white; border-radius:10px; padding:20px; box-shadow:0 3px 10px rgba(0,0,0,0.08); }
+        .detail-card h3 { color:#6c63ff; margin-bottom:15px; border-bottom:1px solid #eee; padding-bottom:10px; }
+
+        .detail-row { display:flex; justify-content:space-between; margin-bottom:10px; border-bottom:1px dashed #eee; padding-bottom:10px; }
+
+        .dog-image img { width:100%; max-width:250px; border-radius:10px; }
+
+        .payment-summary { background:#f9fafc; padding:20px; border-radius:10px; }
+        .cost-row { display:flex; justify-content:space-between; margin-bottom:10px; }
+        .cost-total { font-weight:bold; font-size:1.2rem; color:#6c63ff; }
+
+        .invoice-actions { display:flex; justify-content:space-between; margin-top:30px; }
+        .btn { padding:12px 25px; border:none; border-radius:8px; cursor:pointer; font-weight:600; }
+        .btn-primary { background:#6c63ff; color:white; }
+        .btn-secondary { background:#eee; }
+
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <div id="userSection" class="user-section"></div>
+    <h1 style="margin-top:10px;">DogsHome</h1>
+    <p>Dog Adoption Invoice</p>
+</header>
+
+<nav class="nav-links">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="dogdisplay.html">Adoption</a>
+    <a href="form.html">Form</a>
+    <a href="invoice.html" class="active">Invoice</a>
+</nav>
+
+<div class="invoice-container">
+
+    <!-- Header -->
+    <div class="invoice-header">
+        <div>
+            <h2>Adoption Confirmation</h2>
+            <p>Thank you for adopting from DogsHome!</p>
+        </div>
+
+        <div class="invoice-details">
+            <p class="invoice-id">Invoice #: <span id="invoiceId">--</span></p>
+            <p class="invoice-date">Date: <span id="invoiceDate">--</span></p>
+            <p>Status: <span style="color:#4caf50;font-weight:bold;">Completed</span></p>
+        </div>
+    </div>
+
+    <!-- Adoption Details -->
+    <div class="adoption-details">
+
+        <!-- Adopter -->
+        <div class="detail-card">
+            <h3>Adopter Information</h3>
+            <div class="detail-row"><span>Full Name:</span><span id="adopterName">--</span></div>
+            <div class="detail-row"><span>Email:</span><span id="adopterEmail">--</span></div>
+            <div class="detail-row"><span>Phone:</span><span id="adopterPhone">--</span></div>
+            <div class="detail-row"><span>Address:</span><span id="adopterAddress">--</span></div>
+        </div>
+
+        <!-- Dog -->
+        <div class="detail-card">
+            <h3>Dog Information</h3>
+            <div class="detail-row"><span>Name:</span><span id="dogName">--</span></div>
+            <div class="detail-row"><span>Breed:</span><span id="dogBreed">--</span></div>
+            <div class="detail-row"><span>Adoption Date:</span><span id="dogAdoptionDate">--</span></div>
+
+            <div class="dog-image">
+                <img id="dogImage" src="" alt="Dog">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Payment Summary -->
+    <div class="payment-summary">
+        <h3>Adoption Fee Summary</h3>
+
+        <div class="cost-row"><span>Adoption Fee</span><span id="feeAdoption">₹0.00</span></div>
+        <div class="cost-row"><span>Vaccination & Medical</span><span id="feeVaccination">₹0.00</span></div>
+        <div class="cost-row"><span>Microchipping</span><span id="feeMicrochip">₹0.00</span></div>
+        <div class="cost-row"><span>Starter Kit</span><span id="feeStarterKit">₹0.00</span></div>
+
+        <div class="cost-row cost-total"><span>Total Amount</span><span id="feeTotal">₹0.00</span></div>
+    </div>
+
+    <div class="invoice-actions">
+        <button class="btn btn-secondary" onclick="window.print()">Print</button>
+        <button class="btn btn-primary" onclick="downloadInvoice()">Download PDF</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>DogsHome © 2023. All rights reserved.</p>
+</footer>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="js/invoice.js"></script>
+
+</body>
+</html>

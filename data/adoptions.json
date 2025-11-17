@@ -1,0 +1,114 @@
+{
+  "adoptions": [
+    {
+      "id": 1763277680954,
+      "adopterName": "krishna nautiyal",
+      "email": "nautiyal@naa.com",
+      "phone": "234567890",
+      "address": "derabassi",
+      "dogName": "shivam",
+      "dogBreed": "Bulldog",
+      "adoptionDate": "2025-11-14",
+      "feedback": "badiya sa dena",
+      "dogPrice": 0,
+      "status": "completed",
+      "createdAt": "2025-11-16T07:21:21.072Z",
+      "invoiceId": "DOG-2025-1813",
+      "invoiceDetails": {
+        "adoptionFee": 0,
+        "vaccinationMedical": 75,
+        "microchipping": 25,
+        "starterKit": 50,
+        "totalAmount": 150
+      }
+    },
+    {
+      "id": 1763292861523,
+      "adopterName": "shivam",
+      "email": "shivam0771.becse24@chitkara.edu.in",
+      "phone": "7412399632",
+      "address": "mohri",
+      "dogName": "max",
+      "dogBreed": "Bulldog",
+      "adoptionDate": "2024-12-20",
+      "feedback": "bdiya",
+      "dogPrice": 0,
+      "status": "completed",
+      "createdAt": "2025-11-16T11:34:21.585Z",
+      "invoiceId": "DOG-2025-5568",
+      "invoiceDetails": {
+        "adoptionFee": 0,
+        "vaccinationMedical": 75,
+        "microchipping": 25,
+        "starterKit": 50,
+        "totalAmount": 150
+      }
+    },
+    {
+      "id": 1763307754886,
+      "adopterName": "qwerty",
+      "email": "qwerty@hi.com",
+      "phone": "1234567890",
+      "address": "qwertyuiop",
+      "dogName": "qazxsw",
+      "dogBreed": "Bulldog",
+      "adoptionDate": "2025-11-19",
+      "feedback": "poiujkl",
+      "dogPrice": 0,
+      "status": "completed",
+      "createdAt": "2025-11-16T15:42:34.919Z",
+      "invoiceId": "DOG-2025-7805",
+      "invoiceDetails": {
+        "adoptionFee": 0,
+        "vaccinationMedical": 75,
+        "microchipping": 25,
+        "starterKit": 50,
+        "totalAmount": 150
+      }
+    },
+    {
+      "id": 1763308181517,
+      "adopterName": "satyam",
+      "email": "23bcs13253@cuchd.in",
+      "phone": "7988321432",
+      "address": "VPO. BHANOKHERI",
+      "dogName": "Max",
+      "dogBreed": "Labrador",
+      "adoptionDate": "2025-02-21",
+      "feedback": "123",
+      "dogPrice": 25000,
+      "status": "completed",
+      "createdAt": "2025-11-16T15:49:41.550Z",
+      "invoiceId": "DOG-2025-6945",
+      "invoiceDetails": {
+        "adoptionFee": 25000,
+        "vaccinationMedical": 75,
+        "microchipping": 25,
+        "starterKit": 50,
+        "totalAmount": 25150
+      }
+    },
+    {
+      "id": 1763314894976,
+      "adopterName": "satyam",
+      "email": "23bcs13253@cuchd.in",
+      "phone": "7988321432",
+      "address": "sdfghjkl",
+      "dogName": "Max",
+      "dogBreed": "Labrador",
+      "adoptionDate": "2025-02-21",
+      "feedback": "fghjk",
+      "dogPrice": 500,
+      "status": "completed",
+      "createdAt": "2025-11-16T17:41:35.044Z",
+      "invoiceId": "DOG-2025-2675",
+      "invoiceDetails": {
+        "adoptionFee": 500,
+        "vaccinationMedical": 75,
+        "microchipping": 25,
+        "starterKit": 50,
+        "totalAmount": 650
+      }
+    }
+  ]
+}
